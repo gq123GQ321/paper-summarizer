@@ -1,0 +1,20 @@
+2026-03-16 10:05:43,140 - root - INFO - ============================================================
+2026-03-16 10:05:43,140 - root - INFO - 论文总结批处理软件启动
+2026-03-16 10:05:43,140 - root - INFO - 日志文件: logs\paper_summarizer_20260316_100543.log
+2026-03-16 10:05:43,147 - root - INFO - ============================================================
+2026-03-16 10:05:43,147 - wechat_publisher - INFO - 开始发布论文总结: s13638-019-1396-2_summary_20260315_185551.md
+2026-03-16 10:05:43,692 - wechat_publisher - ERROR - 获取 access_token 失败: 获取access_token失败: invalid ip 182.242.225.36 ipv6 ::ffff:182.242.225.36, not in whitelist rid: 69b76576-12848c6a-6a5a53a2
+2026-03-16 10:05:43,692 - __main__ - ERROR - 发布失败: 获取access_token失败: invalid ip 182.242.225.36 ipv6 ::ffff:182.242.225.36, not in whitelist rid: 69b76576-12848c6a-6a5a53a2
+Traceback (most recent call last):
+  File "C:\Users\gq199\Desktop\Trae\publish_to_wechat.py", line 123, in main
+    result = publisher.publish_summary(markdown_path, author=args.author)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gq199\Desktop\Trae\wechat_publisher.py", line 158, in publish_summary
+    media_id = self.create_draft([article])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gq199\Desktop\Trae\wechat_publisher.py", line 89, in create_draft
+    access_token = self.get_access_token()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gq199\Desktop\Trae\wechat_publisher.py", line 50, in get_access_token
+    raise Exception(f"获取access_token失败: {data.get('errmsg', '未知错误')}")
+Exception: 获取access_token失败: invalid ip 182.242.225.36 ipv6 ::ffff:182.242.225.36, not in whitelist rid: 69b76576-12848c6a-6a5a53a2

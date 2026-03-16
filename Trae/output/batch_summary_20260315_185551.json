@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-03-15T18:55:51.846984",
+  "total_papers": 1,
+  "successful": 1,
+  "failed": 0,
+  "results": [
+    {
+      "file_name": "s13638-019-1396-2.pdf",
+      "file_path": "papers\\s13638-019-1396-2.pdf",
+      "success": true,
+      "error": null,
+      "output_path": "output\\s13638-019-1396-2_summary_20260315_185551.md"
+    }
+  ]
+}
